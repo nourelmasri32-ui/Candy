@@ -1,0 +1,69 @@
+body {
+    background-color: black;
+}
+
+#img4 {
+    width: 100%;
+    max-width: 768px;
+    height: 150px;
+
+}
+
+div {
+    width: 90%;
+    max-width: 350px;
+    height: 350px;
+    margin: 5px auto;
+
+}
+
+.img {
+    width: 90%;
+    max-width: 390px;
+    height: 350px;
+    margin: auto;
+    box-shadow: 20px 15px 20px 5px rgb(14, 238, 134), 20px 15px 50px 5px rgb(244, 62, 7);
+    border-radius: 20px;
+
+}
+
+p {
+    color: rgb(255, 0, 13);
+    border: dashed greenyellow 5px;
+    margin: 20px auto;
+    font-size: larger;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+a {
+    border: 2px solid black;
+    background-color: rgb(26, 195, 82);
+    border-radius: 10px;
+    width: 90px;
+    height: 40px;
+    font-size: larger;
+    margin-bottom: 10px;
+    color: rgb(5, 5, 5);
+    padding: 5px;
+    border-radius: 0px 50px 50px 0px;
+    text-decoration: none;
+}
+
+h2 {
+    color: chartreuse;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    text-shadow: 3px 2px 1px green;
+}
+
+#img3 {
+    width: 50px;
+}
+
+h3 {
+    color: #ff0000;
+    direction: rtl;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 5px 5px;
+}
