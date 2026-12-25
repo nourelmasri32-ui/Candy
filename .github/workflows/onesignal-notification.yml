@@ -12,4 +12,4 @@ jobs:
           curl -X POST "https://onesignal.com/api/v1/notifications" \
             -H "Content-Type: application/json; charset=utf-8" \
             -H "Authorization: Basic ${{ secrets.ONESIGNAL_REST_API_KEY }}" \
-            -d '{"app_id": "${{ secrets.ONESIGNAL_APP_ID }}", "contents": {"en": "New update in repository!"}}'
+            -d '{"app_id": "${{ secrets.ONESIGNAL_APP_ID }}", "contents": {"en": "candy:تم اضافه الجديد"}}'
