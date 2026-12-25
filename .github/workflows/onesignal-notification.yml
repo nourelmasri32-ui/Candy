@@ -1,37 +1,15 @@
-name: Send OneSignal Notification
+name: Notify
 
 on:
-
-  push:
-
-    branches:
-
-      - main
+  push
 
 jobs:
-
   notify:
-
     runs-on: ubuntu-latest
-
     steps:
-
       - name: Trigger OneSignal Notification
-
         run: |
-
           curl -X POST "https://onesignal.com/api/v1/notifications" \
-
             -H "Content-Type: application/json; charset=utf-8" \
-
-            -H "Authorization: Basic os_v2_app_qgom2cqlvfh4to33m56ladkkkrazc7b2u6tefpf24satisq2dofagkih6flvxpf4seqlmaeyzrt5q2vkj5y2wdmwddoo2yxtuzakeha" \
-
-            -d '{
-
-              "app_id": "${{secrets.ONESIGNAL_APP_ID}}",
-
-              "included_segments": ["Subscribed Users"],
-
-              "contents": {"en": "رساله تجريبيه"}
-
-            }'
+            -H "Authorization: Basic ${{ secrets.ONESIGNAL_REST_API_KEY }}" \
+            -d '{"app_id": "${{ secrets.ONESIGNAL_APP_ID }}", "contents": {"en": "New update in repository!"}}'
