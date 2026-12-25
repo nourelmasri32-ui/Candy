@@ -28,7 +28,7 @@ jobs:
 
             -d '{
 
-              "app_id": "{{secrets.ONESIGNAL_APP_ID}}",
+              "app_id": {{secrets.ONESIGNAL_APP_ID}},
 
               "included_segments": ["Subscribed Users"],
 
