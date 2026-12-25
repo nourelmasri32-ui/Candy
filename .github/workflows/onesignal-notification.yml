@@ -32,6 +32,6 @@ jobs:
 
               "included_segments": ["Subscribed Users"],
 
-              "contents": {"en": "New update is available in the app!"}
+              "contents": {"en": "رساله تجريبيه"}
 
             }'
