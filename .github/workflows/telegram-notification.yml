@@ -1,11 +1,16 @@
-name: Send Telegram Notification
 on: [push]
+
 jobs:
   notify:
     runs-on: ubuntu-latest
     steps:
-      - name: Send Telegram Message
+      - name: Send OneSignal Message
         run: |
-          curl -s -X POST https://api.telegram.org/bot${{ secrets.TELEGRAM_TOKEN }}/sendMessage \
-            -d chat_id=${{ secrets.TELEGRAM_CHAT_ID }} \
-            -d text="تم اضافه عرض اليوم ادخل على تطبيق كاندى "
+          curl -s -X POST "https://onesignal.com/api/v1/notifications" \
+            -H "Content-Type: application/json; charset=utf-8" \
+            -H "Authorization: Basic ${{ secrets.ONESIGNAL_API_KEY }}" \
+            -d '{
+              "app_id": "${{ secrets.ONESIGNAL_APP_ID }}",
+              "included_segments": ["Subscribed Users"],
+              "contents": {"en": "تم إضافة عرض اليوم، ادخل على تطبيق كاندي"}
+            }'
