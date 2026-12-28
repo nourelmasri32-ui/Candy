@@ -61,6 +61,7 @@ h2 {
     width: 50px;
 }
 
+h5,
 h4 {
     color: #ff0000;
     direction: rtl;
@@ -69,7 +70,7 @@ h4 {
 }
 
 #img30 {
-    width: 175px;
+    width: 160px;
 
 }
 
